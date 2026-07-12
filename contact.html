@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact | NAIVEDYAM</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+
+<a href="index.html">
+
+<img src="images/logo.png" alt="NAIVEDYAM">
+
+</a>
+
+</div>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="products.html">Products</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="contact.html" class="active">Contact</a></li>
+
+<li>
+
+<a href="cart.html">
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+Cart
+
+<span class="cart-count">0</span>
+
+</a>
+
+</li>
+
+<li>
+
+<a href="login.html" class="login-btn">
+
+Login
+
+</a>
+
+</li>
+
+</ul>
+
+<div class="menu-toggle">
+
+<i class="fa-solid fa-bars"></i>
+
+</div>
+
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="page-title">
+
+<h1>Contact Us</h1>
+
+<p>We're here to help you.</p>
+
+</section>
+
+<section style="width:90%;max-width:1200px;margin:80px auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(350px,1fr));gap:50px;">
+
+<!-- CONTACT INFO -->
+
+<div>
+
+<h2 style="color:#8B4513;margin-bottom:25px;">
+
+Get in Touch
+
+</h2>
+
+<p style="margin-bottom:20px;">
+
+<i class="fa-solid fa-location-dot"></i>
+
+Lakhisarai, Bihar, India
+
+</p>
+
+<p style="margin-bottom:20px;">
+
+<i class="fa-solid fa-phone"></i>
+
++91 9876543210
+
+</p>
+
+<p style="margin-bottom:20px;">
+
+<i class="fa-solid fa-envelope"></i>
+
+info@naivedyam.com
+
+</p>
+
+<p style="margin-bottom:20px;">
+
+<i class="fa-solid fa-clock"></i>
+
+Open Daily: 8 AM – 9 PM
+
+</p>
+
+</div>
+
+<!-- CONTACT FORM -->
+
+<div>
+
+<form id="contactForm">
+
+<input
+type="text"
+placeholder="Your Name"
+required
+style="width:100%;padding:15px;margin-bottom:15px;border:1px solid #ddd;border-radius:10px;">
+
+<input
+type="email"
+placeholder="Email Address"
+required
+style="width:100%;padding:15px;margin-bottom:15px;border:1px solid #ddd;border-radius:10px;">
+
+<input
+type="tel"
+placeholder="Mobile Number"
+required
+style="width:100%;padding:15px;margin-bottom:15px;border:1px solid #ddd;border-radius:10px;">
+
+<textarea
+placeholder="Your Message"
+rows="6"
+required
+style="width:100%;padding:15px;border:1px solid #ddd;border-radius:10px;margin-bottom:20px;"></textarea>
+
+<button
+
+type="submit"
+
+style="width:100%;padding:15px;background:#8B4513;color:white;border:none;border-radius:10px;font-size:18px;cursor:pointer;">
+
+Send Message
+
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="footer-content">
+
+<div>
+
+<h3>NAIVEDYAM</h3>
+
+<p>Fresh Traditional Pedha.</p>
+
+</div>
+
+<div>
+
+<h3>Quick Links</h3>
+
+<p><a href="index.html">Home</a></p>
+
+<p><a href="products.html">Products</a></p>
+
+<p><a href="about.html">About</a></p>
+
+</div>
+
+<div>
+
+<h3>Follow Us</h3>
+
+<a href="#"><i class="fab fa-facebook"></i></a>
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+<a href="#"><i class="fab fa-youtube"></i></a>
+
+</div>
+
+</div>
+
+<p style="text-align:center;padding:20px;">
+
+© <span id="year"></span> NAIVEDYAM
+
+</p>
+
+</footer>
+
+<script>
+
+document.getElementById("contactForm").addEventListener("submit",function(e){
+
+e.preventDefault();
+
+alert("Thank you! Your message has been sent successfully.");
+
+this.reset();
+
+});
+
+</script>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>

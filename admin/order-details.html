@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Order Details</title>
+
+<link rel="stylesheet" href="css/admin.css">
+
+</head>
+
+<body>
+
+<div class="main">
+
+<h1>Order Details</h1>
+
+<div class="card">
+
+<h2>Customer Information</h2>
+
+<p><strong>Name:</strong> <span id="customerName"></span></p>
+
+<p><strong>Email:</strong> <span id="email"></span></p>
+
+<p><strong>Phone:</strong> <span id="phone"></span></p>
+
+<p><strong>Address:</strong> <span id="address"></span></p>
+
+<p><strong>Payment:</strong> <span id="paymentMethod"></span></p>
+
+<p><strong>Status:</strong> <span id="status"></span></p>
+
+<p><strong>Total:</strong> ₹<span id="total"></span></p>
+
+</div>
+
+<br>
+
+<div class="card">
+
+<h2>Ordered Products</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Image</th>
+
+<th>Product</th>
+
+<th>Price</th>
+
+<th>Quantity</th>
+
+<th>Subtotal</th>
+
+</tr>
+
+</thead>
+
+<tbody id="productTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+<br>
+
+<button onclick="window.print()" class="btn btn-view">
+
+Print Invoice
+
+</button>
+
+</div>
+
+<script type="module" src="js/order-details.js"></script>
+
+</body>
+
+</html>
